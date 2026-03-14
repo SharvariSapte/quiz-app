@@ -144,6 +144,7 @@ if(selectedOptionValue == correctAnswer){
     selected.classList.add("correct");
   } else{
     selected.classList.add("incorrect");
+    
   }
 console.log(score);
 nextbtn.disabled = false;
