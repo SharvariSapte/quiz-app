@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="timer">
+            <span class="qtimer">Current question <span id="questiontime">30</span></span>
+            <span class="qtimer">Quiz timer <span id="quiztime">0 : 0 : 0</span></span>
+            <div class="score">Score: <span id="score">0</span></div>
+        </div>
+        <div class="container">
+            <div class="question" id ="q">Press next to begin quiz</div>
+            <div class="options">
+            <div><button class="opt"></button></div>
+            <div><button class="opt"></button></div>
+            <div><button class="opt"></button></div>
+            <div><button class="opt"></button></div>
+            </div>
+            <div class="controls">
+                <button class="next" id ="submit">Submit</button>
+                <button class="next" id="nxt">Next</button>
+            </div>
+        </div>
+    </div>
+    <div class ="noDisplay">
+    <div class="resultpage" id="summarypage">
+        <div class="heading">FINAL SCORE</div>
+        <div class="progress"><div class="showscore"></div></div>
+        <div class="message"></div>
+        <div class="time">Quiz completed in: 0:0:0</div>
+    </div>
+    </div>
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

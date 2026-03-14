@@ -1,0 +1,158 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    color: #25343F;
+}
+
+.page{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-around;
+    background-color: #25343F;
+}
+.qtimer{
+    margin-top: 2%;
+    margin-bottom: -2%;
+}
+.timer{
+    width: 100%;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 25px;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.container{
+    height: 60%;
+    width: 70%;
+    background-color: #EAEFEF;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.question{
+    background-color: #BFC9D1;
+    width: 96%;
+    border-radius: 20px;
+    height: 20%;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.options{
+    height: 58%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 95%;
+    
+}
+.opt{
+margin-top: 25px;
+margin-left: 20px;
+border: none;
+font-family: 'Courier New', Courier, monospace;
+color: #25343F;
+font-size: 1.4em;
+font-weight: 1px;
+}
+.opt:hover{
+    font-weight: bolder;
+}
+.selected {
+    font-weight: bold;
+}
+
+.controls{
+    width: 95%;
+    height: 12%;
+    padding: 10px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    column-gap: 20px;
+}
+.next{
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;  
+    border: none;
+    background-color: #BFC9D1;
+    color: #25343F;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+}
+
+.next:hover{
+    background-color: #739bbd;
+    font-weight: bold;
+}
+.nohover {
+  pointer-events: none; 
+}
+
+.next:disabled{
+    background-color: grey;
+    color: darkgray
+}
+
+.correct{
+    color: green;
+}
+.incorrect{
+    color:red;
+}
+.score{
+    color: white;
+    display: block;
+    position: relative;
+    width: 60%;
+    margin-top: 20px;
+}
+
+.noDisplay{
+    display: none;
+}
+
+.resultpage{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+.heading{
+    width: 100%;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2rem;
+}
+.progress{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.showscore{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 100px;
+}
+
+.time{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+.message{
+    width: 100%;
+    text-align: center;
+     font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+}
